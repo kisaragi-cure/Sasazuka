@@ -1307,18 +1307,24 @@ background-color: #ffffff;
 <div id="ko06-4" style="position: absolute; top: 10545px; left:685px; font-size:12pt; "></div>
 <div id="ko06-4c" style="position: absolute; top: 10600px; left:675px; font-size:12pt; color:#FF0000; "></div>
 
-<div style="position: absolute; top: 5590px; left:695px; color:#ffffff; font-size:12pt"><p></p></div>
-<div id="ti25dep11" style="position: absolute; top: 5630px; left:705px; color:#ffffff; font-size:12pt; "></div>
-<div id="ti25dep12" style="position: absolute; top: 5630px; left:745px; color:#ffffff; font-size:12pt; "></div>
-<div id="ti25dep13" style="position: absolute; top: 5630px; left:825px; color:#ffffff; font-size:12pt; "></div>
-<div id="ti25dep14" style="position: absolute; top: 5630px; left:875px; color:#ffffff; font-size:12pt; "></div>
-<div id="ti25dep15" style="position: absolute; top: 5630px; left:915px; color:#ffffff; font-size:12pt; "></div>
+<div style="position: absolute; top: 10905px; left:610px;  color:#0000dd; font-size:14pt"><p>●</p></div> <!快速停車駅>
+<div style="position: absolute; top: 10905px; left:630px;  color:#cfbc30; font-size:14pt"><p>●</p></div> <!区急停車駅>
+<div style="position: absolute; top: 10925px; left:610px; font-size:18pt"><p>京王永山</p></div>
 
-<div id="ti25dep21" style="position: absolute; top: 5655px; left:705px; color:#ffffff; font-size:12pt; "></div>
-<div id="ti25dep22" style="position: absolute; top: 5655px; left:745px; color:#ffffff; font-size:12pt; "></div>
-<div id="ti25dep23" style="position: absolute; top: 5655px; left:825px; color:#ffffff; font-size:12pt; "></div>
-<div id="ti25dep24" style="position: absolute; top: 5655px; left:875px; color:#ffffff; font-size:12pt; "></div>
-<div id="ti25dep25" style="position: absolute; top: 5655px; left:915px; color:#ffffff; font-size:12pt; "></div>
+
+
+<div style="position: absolute; top: 4575px; left:640px; color:#ffffff; font-size:12pt"><p>１ ２ ３ ４ 新宿 下り発車順序</p></div>
+<div id="ti25dep11" style="position: absolute; top: 4620px; left:700px; color:#ffffff; font-size:12pt; ">調 整 中</div>
+<div id="ti25dep12" style="position: absolute; top: 4620px; left:775px; color:#ffffff; font-size:12pt; "></div>
+<div id="ti25dep13" style="position: absolute; top: 4620px; left:650px; color:#ffffff; font-size:12pt; "></div>
+<div id="ti25dep14" style="position: absolute; top: 4620px; left:865px; color:#ffffff; font-size:12pt; "></div>
+<div id="ti25dep15" style="position: absolute; top: 4620px; left:890px; color:#ffffff; font-size:12pt; "></div>
+
+<div id="ti25dep21" style="position: absolute; top: 4645px; left:700px; color:#ffffff; font-size:12pt; "></div>
+<div id="ti25dep22" style="position: absolute; top: 4645px; left:775px; color:#ffffff; font-size:12pt; "></div>
+<div id="ti25dep23" style="position: absolute; top: 4645px; left:650px; color:#ffffff; font-size:12pt; "></div>
+<div id="ti25dep24" style="position: absolute; top: 4645px; left:865px; color:#ffffff; font-size:12pt; "></div>
+<div id="ti25dep25" style="position: absolute; top: 4645px; left:890px; color:#ffffff; font-size:12pt; "></div>
 <div style="position: absolute; top: 5680px; left:695px; color:#ff0000;  font-size:11pt"><p></p></div>
 
 <div style="position: absolute; top: 4715px; left:150px; color:#ffffff; font-size:12pt"><p>５ 新宿 東行発車順序</p></div>
@@ -1333,9 +1339,19 @@ background-color: #ffffff;
 <div id="ti26dep23" style="position: absolute; top: 4785px; left:150px; color:#ffffff; font-size:12pt; "></div>
 <div id="ti26dep24" style="position: absolute; top: 4785px; left:335px; color:#ffffff; font-size:12pt; "></div>
 <div id="ti26dep25" style="position: absolute; top: 4785px; left:385px; color:#ff0000; font-size:12pt; "></div>
+
+<div style="position: absolute; top: 4605px; left:630px; color:#ffffff; font-size:8pt"><p>京</p></div>
+<div style="position: absolute; top: 4620px; left:630px; color:#ffffff; font-size:8pt"><p>王</p></div>
+<div style="position: absolute; top: 4635px; left:630px; color:#ffffff; font-size:8pt"><p>線</p></div>
+
+<div style="position: absolute; top: 4660px; left:630px; color:#ffffff; font-size:8pt"><p>新</p></div>
+<div style="position: absolute; top: 4672px; left:630px; color:#ffffff; font-size:8pt"><p>線</p></div>
+
+
+
 <div style="position: absolute; top: 4805px; left:130px; color:#ff0000;  font-size:11pt"><p>※時刻表に掲載の内容で表示しています。</p></div>
 
-<div style="position: absolute; top: 11000px; left:1000px; font-size:18pt"><p>　</p></div>
+<div style="position: absolute; top: 11500px; left:1000px; font-size:18pt"><p>　</p></div>
 
 </nobr>
 </font>
@@ -1402,16 +1418,6 @@ request4.onload = () => {
   if (request4.readyState === request3.DONE) {
     if (request4.status === 200) {
 var data5 = JSON.parse(request4.responseText.replaceAll("odpt:","odpt"));
-
-var request5 = new XMLHttpRequest();
-request5.open("GET", "https://api.odpt.org/api/v4/odpt:StationTimetable?odpt:station=odpt.Station:TokyoMetro.Namboku.ShirokaneTakanawa&acl:consumerKey=qkpjriztbhvaxwjzum1oluug1hnfvwfq3ztxnsb56xtbt6qve7zdwv8bb73ajavy", true);
-request5.responseType = "text";
-
-request5.onload = () => {
-  if (request5.readyState === request3.DONE) {
-    if (request5.status === 200) {
-var data7 = JSON.parse(request5.responseText.replaceAll("odpt:","odpt"));
-
 
 //更新時刻
 var koshinT =   JSON.stringify(data[0].dcdate) ;
@@ -1543,14 +1549,12 @@ now = now.getHours();
 if ( day > 0 && day < 6 ) {
       var data4= JSON.parse(JSON.stringify(data3[1].odptstationTimetableObject)); 
       var data6= JSON.parse(JSON.stringify(data5[1].odptstationTimetableObject)); 
-      var data8= JSON.parse(JSON.stringify(data7[3].odptstationTimetableObject)); 
       var data9= JSON.parse(JSON.stringify(data5[1].odptstationTimetableObject)); 
       weekday.style.color = '#0000ff'; //文字
 
 } else {
       var data4= JSON.parse(JSON.stringify(data3[0].odptstationTimetableObject)); 
       var data6= JSON.parse(JSON.stringify(data5[0].odptstationTimetableObject)); 
-      var data8= JSON.parse(JSON.stringify(data7[2].odptstationTimetableObject)); 
       var data9= JSON.parse(JSON.stringify(data5[0].odptstationTimetableObject)); 
       weekend.style.color = '#ff0000'; //文字
 
@@ -3625,10 +3629,6 @@ if ( ojm02 == 0){
     }
   }
 };
-request5.send(null);
-    }
-  }
-};
 request4.send(null);
 
     }
@@ -3654,13 +3654,173 @@ request2.responseType = "text";
 request2.onload = () => {
   if (request2.readyState === request2.DONE) {
     if (request2.status === 200) {
+
+
+var request3 = new XMLHttpRequest();
+request3.open("GET", "https://api-challenge.odpt.org/api/v4/odpt:StationTimetable?odpt:station=odpt.Station:Keio.Keio.Shinjuku&acl:consumerKey=wizrymexdtbv1gh681zdmx5twvcfnanpmwoc5qu6iuzwunny8c4v0c5q4c1hm7r0", true);
+request3.responseType = "text";
+
+request3.onload = () => {
+  if (request3.readyState === request2.DONE) {
+    if (request3.status === 200) {
+
+var data3 = JSON.parse(request3.responseText.replaceAll("odpt:","odpt"));
+console.log(data3);
+
+
+
+//新宿発車
+	
+      len = JSON.stringify(data3.length) ;
+
+      let len3 = '';
+
+      let p = 1;
+      let timesec = 0;
+      let now = new Date();
+      let day = now.getDay();
+      let month = now.getMonth();
+      let date = now.getDate();
+      let ji = now.getHours() ;
+      let fun = now.getMinutes();
+
+      	let year = now.getYear();
+	let today = '' + year +  month +  date;
+
+
+	if ( month == 0 && date > 0 && date < 4 ) {
+	day = 0;
+	}
+	if ( month == 1 && date == 11 ) {
+	day = 0;
+	}
+	if ( month == 1 && date == 23 ) {
+	day = 0;
+	}
+	if ( month == 3 && date == 29 ) {
+	day = 0;
+	}
+	if ( month == 4 && date == 3 ) {
+	day = 0;
+	}
+	if ( month == 4 && date == 4 ) {
+	day = 0;
+	}
+	if ( month == 4 && date == 5 ) {
+	day = 0;
+	}
+	if ( month == 7 && date == 11 ) {
+	day = 0;
+	}
+	if ( month == 10 && date == 3 ) {
+	day = 0;
+	}
+	if ( month == 10 && date == 23 ) {
+	day = 0;
+	}
+	if ( month == 11 && date == 30 ) {
+	day = 0;
+	}
+	if ( month == 11 && date == 31 ) {
+	day = 0;
+	}
+
+
+	if (localStorage.getItem('weekday') == today) {
+      weekend.style.color = '#000000'; //文字
+      weekday.style.color = '#0000ff'; //文字
+	day = 1;
+	}
+	if (localStorage.getItem('weekend') == today) {
+      weekend.style.color = '#ff0000'; //文字
+      weekday.style.color = '#000000'; //文字
+	day = 0;
+	}
+
+
+now = now.getHours();
+
+	if ( now < 3 ) {
+		timesec = 4;
+	} else if ( now > 2 && now < 10 ) {
+		timesec = 1;
+		m = 0;
+	} else if ( now < 15 ) {
+		timesec = 2;
+		m = 30;
+	} else if ( now < 20 ) {
+		timesec = 3;
+		m = 60;
+	} else if ( now < 25 ) {
+		timesec = 4;
+		m = 80;
+	}
+	p = m;
+	var dest = {};
+	var newkind = {};
+	var kindn = {};
+	var desn = {};
+if ( day > 0 && day < 6 ) {
+      var data4= JSON.parse(JSON.stringify(data3[2].odptstationTimetableObject)); //新宿
+      weekday.style.color = '#0000ff'; //文字
+
+
+} else {
+      var data4= JSON.parse(JSON.stringify(data3[0].odptstationTimetableObject)); //新宿
+      weekend.style.color = '#ff0000'; //文字
+}
+      len3 = JSON.stringify(data4.length) ;
+if ( len3 - m > 100 && timesec != 4 ){
+	len3 = m +100 ;
+}
+
+	let idx5 = 0;
+
+	let kind5 = '';
+	let des5 = '';
+	let dep5 = '';
+	let num5 = '';
+	let ptf5 = '';
+
+	let kind6 = '';
+	let des6 = '';
+	let dep6 = '';
+	let num6 = '';
+	let ptf6 = '';
+m = p;
+      len3 = JSON.stringify(data4.length) ;
+	var desta = {};
+	var newkinda = {};
+	var kindna = {};
+	var desna = {};
+	var index = {};
+	var from = {};
+
+for ( m = m; m < len3; m++) {
+	var dest1 = JSON.stringify(data4[m].odpttrainNumber); 
+  	var dest2 = "'0'";
+	var dest3 = JSON.stringify(data4[m].odptdepartureTime); 
+	var dest5 = JSON.stringify(data4[m].odpttrainType); 
+	var dest4 = JSON.stringify(data4[m].odptdestinationStation); 
+console.log(dest1 + dest3 + dest4);
+if (dest4 == undefined ){
+	dest4 = "'0'";
+}
+	index[dest1] = m + 1;
+	desta[m] = dest1;
+	from[m] = dest2;
+	newkinda[m] = dest3;
+	kindna[m] = dest5;
+	desna[m] = dest4;
+}
+
 var data2 = JSON.parse(request2.responseText);
 var len = JSON.stringify(data2.TS.length) ;
 var n = 0;
 var m = 0;
 let info = '';
 let nameText = document.getElementById('ty01-3a');
-let now = Math.floor(Date.now() / 60000) ;
+ now = Math.floor(Date.now() / 60000) ;
 
 //更新時刻
 var koshinK =  JSON.stringify(data2.up[0].dt[0].yy) + "/" + JSON.stringify(data2.up[0].dt[0].mt) + "/" + JSON.stringify(data2.up[0].dt[0].dy) + " " + JSON.stringify(data2.up[0].dt[0].hh) + ":" + JSON.stringify(data2.up[0].dt[0].mm) + ":" + JSON.stringify(data2.up[0].dt[0].ss) ;
@@ -3713,7 +3873,7 @@ default:
 
 //化け設定
 var bake = JSON.stringify(data2.TS[n].ps[m].inf) ;
-console.log( bake );
+
 
 //行先設定
 var dest = JSON.stringify(data2.TS[n].ps[m].ik_tr) ;
@@ -4788,7 +4948,6 @@ default:
 
 //化け設定
 var bake = JSON.stringify(data2.TB[n].ps[m].inf) ;
-console.log( bake );
 
 
 //行先設定
@@ -4926,6 +5085,7 @@ default:
 	break;
 }
 
+var unban1 = '"' + retsuban + '"';
 
 if ( delay == "0"){
  delay = "" ;
@@ -5050,6 +5210,7 @@ case '"D002"': //京王新宿→笹塚
 	doc0= document.getElementById("ti21-24b");  
 	doc1= document.getElementById("ti21-24c"); 
 	} else {
+
 	nameText = document.getElementById('ti21-241a');
 	if ( nameText.value == "" ){
 	target = document.getElementById('ti21-241ad');
@@ -5063,6 +5224,28 @@ case '"D002"': //京王新宿→笹塚
 	doc1= document.getElementById("ti21-242c"); 
 	}
 	}
+
+if ( index[unban1] != undefined ){
+		if ( idx5 < index[unban1] ){
+		idx5 = 	index[unban1];
+	if ( kindna[index[unban1] ] != undefined ){
+		kind5 = kindna[index[unban1]].replaceAll('"','');
+		des5 = desna[index[unban1]].replaceAll('"','');
+		dep5 = newkinda[index[unban1]].replaceAll('"','');
+		num5 = desta[index[unban1]].replaceAll('"','');
+		ptf5 = from[index[unban1]].replaceAll('"','');
+	}
+	if ( kindna[index[unban1] +1 ] != undefined ){
+		kind6 = kindna[index[unban1] +1 ].replaceAll('"','');
+		des6 = desna[index[unban1] +1 ].replaceAll('"','');
+		dep6 = newkinda[index[unban1] +1 ].replaceAll('"','');
+		num6 = desta[index[unban1] +1 ].replaceAll('"','');
+		ptf6 = from[index[unban1] +1 ].replaceAll('"','');
+	}
+		}
+	}
+console.log( kind5 );
+
 	break;
 case '"U001"': //笹塚→京王新宿
 	nameText = document.getElementById('ti24-21a');
@@ -5603,7 +5786,145 @@ break ;
 
 }
 
+console.log( des5 );
 
+//新宿発車順序ここから
+
+if (kind5 != ""){
+
+
+	if (ptf5 == "0") {
+	ptf5 = ""
+	} else {
+	ptf5 = ""
+	}
+
+	switch (kind5) {
+	case 'odpt.TrainType:Keio.LimitedExpress' :
+	kind5 = '&nbsp;' + "特　急" + '&nbsp;';
+	document.getElementById("ti25dep11").style.backgroundColor = '#FF1493'
+	break;
+
+	case 'odpt.TrainType:Keio.Express' :
+	kind5 = '&nbsp;' + "急　行" + '&nbsp;';
+	document.getElementById("ti25dep11").style.backgroundColor = '#00B5BE'
+	break;
+
+	case 'odpt.TrainType:Keio.Local' :
+	kind5 = '各駅停車';
+	break;
+
+
+	default:
+	}
+console.log(des5 );
+
+	switch (des5) {
+	case '[odpt.Station:Keio.Keio.KeioHachioji]':
+	des5 = "京王八王子";
+	break;
+
+	case '[odpt.Station:Keio.Takao.Takaosanguchi]':
+	des5 = '&nbsp;' + "高尾山口";
+	break;
+
+	case '[odpt.Station:Keio.Keio.Takahatafudo]':
+	des5 = '&nbsp;' + "高幡不動";
+	break;
+
+	case '[odpt.Station:Keio.Sagamihara.KeioTamaCenter]':
+	des5 = "多摩センタ";
+	break;
+
+	case '[odpt.Station:Keio.Sagamihara.Hashimoto]':
+	des5 = "　橋　本　";
+	break;
+
+	default:
+	des5 = "ー";
+	}
+}
+
+if (kind6 != ""){
+
+
+	if (ptf6 == "0") {
+	ptf6 = ""
+	} else {
+	ptf6 = ""
+	}
+
+	switch (kind6) {
+	case 'odpt.TrainType:Keio.LimitedExpress' :
+	kind6 = '&nbsp;' + "特　急" + '&nbsp;';
+	document.getElementById("ti25dep21").style.backgroundColor = '#FF1493'
+	break;
+
+	case 'odpt.TrainType:Keio.Express' :
+	kind6 = '&nbsp;' + "急　行" + '&nbsp;';
+	document.getElementById("ti25dep21").style.backgroundColor = '#00B5BE'
+	break;
+
+	case 'odpt.TrainType:Keio.Local' :
+	kind6 = '各駅停車';
+	break;
+
+
+	default:
+	}
+
+
+	switch (des6) {
+	case '[odpt.Station:Keio.Keio.KeioHachioji]' :
+	des6 = "京王八王子";
+	break;
+
+	case '[odpt.Station:Keio.Takao.Takaosanguchi]' :
+	des6 = '&nbsp;' + "高尾山口";
+	break;
+
+	case '[odpt.Station:Keio.Keio.Takahatafudo]' :
+	des6 = '&nbsp;' + "高幡不動";
+	break;
+
+	case '[odpt.Station:Keio.Sagamihara.KeioTamaCenter]':
+	des6 = "多摩センタ";
+	break;
+
+	case '[odpt.Station:Keio.Sagamihara.Hashimoto]':
+	des6 = "　橋　本　";
+	break;
+
+	default:
+	des6 = "ー";
+	}
+}
+
+console.log( kind5 );
+
+	document.getElementById("ti25dep11").innerHTML= kind5 ;
+	document.getElementById("ti25dep12").innerHTML= des5 ;
+	document.getElementById("ti25dep13").innerHTML= dep5 ;
+	document.getElementById("ti25dep14").innerHTML= num5 ;
+	document.getElementById("ti25dep15").innerHTML= ptf5 ;
+
+	document.getElementById("ti25dep21").innerHTML= kind6 ;
+	document.getElementById("ti25dep22").innerHTML= des6 ;
+	document.getElementById("ti25dep23").innerHTML= dep6 ;
+	document.getElementById("ti25dep24").innerHTML= num6 ;
+	document.getElementById("ti25dep25").innerHTML= ptf6 ;
+
+
+//ここまで
+
+
+
+
+    }
+  }
+};
+
+request3.send(null);
 
     }
   }
