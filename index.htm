@@ -5837,6 +5837,15 @@ if (kind5 != ""){
 	kind5 = '各駅停車';
 	break;
 
+	case 'odpt.TrainType:Keio.SemiExpress' :
+	kind5 = '区間急行';
+	document.getElementById("ti25dep11").style.backgroundColor = '#7CFC00'
+	break;
+
+	case 'odpt.TrainType:Keio.Rapid' :
+	kind5 = '&nbsp;' + "快　速" + '&nbsp;';
+	document.getElementById("ti25dep11").style.backgroundColor = '#0000FF'
+	break;
 
 	default:
 	}
@@ -5891,7 +5900,16 @@ if (kind6 != ""){
 	case 'odpt.TrainType:Keio.Local' :
 	kind6 = '各駅停車';
 	break;
+			
+	case 'odpt.TrainType:Keio.SemiExpress' :
+	kind6 = '区間急行';
+	document.getElementById("ti25dep21").style.backgroundColor = '#7CFC00'
+	break;
 
+	case 'odpt.TrainType:Keio.Rapid' :
+	kind6 = '&nbsp;' + "快　速" + '&nbsp;';
+	document.getElementById("ti25dep21").style.backgroundColor = '#0000FF'
+	break;
 
 	default:
 	}
