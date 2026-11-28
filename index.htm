@@ -1312,8 +1312,10 @@ background-color: #ffffff;
 <div style="position: absolute; top: 10925px; left:610px; font-size:18pt"><p>京王永山</p></div>
 
 
-
-<div style="position: absolute; top: 4575px; left:640px; color:#ffffff; font-size:12pt"><p>１ ２ ３ ４ 新宿 下り発車順序</p></div>
+<div style="position: absolute; top: 4575px; left:640px; color:#ffffff; font-size:12pt"><p>１</p></div>
+<div style="position: absolute; top: 4575px; left:664px; color:#ffffff; font-size:12pt"><p>２</p></div>
+<div style="position: absolute; top: 4575px; left:688px; color:#ffffff; font-size:12pt"><p>３</p></div>
+<div style="position: absolute; top: 4575px; left:712px; color:#ffffff; font-size:12pt"><p>４ 新宿 下り発車順序</p></div>
 <div id="ti25dep11" style="position: absolute; top: 4620px; left:700px; color:#ffffff; font-size:12pt; ">調 整 中</div>
 <div id="ti25dep12" style="position: absolute; top: 4620px; left:775px; color:#ffffff; font-size:12pt; "></div>
 <div id="ti25dep13" style="position: absolute; top: 4620px; left:650px; color:#ffffff; font-size:12pt; "></div>
@@ -3802,7 +3804,6 @@ for ( m = m; m < len3; m++) {
 	var dest3 = JSON.stringify(data4[m].odptdepartureTime); 
 	var dest5 = JSON.stringify(data4[m].odpttrainType); 
 	var dest4 = JSON.stringify(data4[m].odptdestinationStation); 
-console.log(dest1 + dest3 + dest4);
 if (dest4 == undefined ){
 	dest4 = "'0'";
 }
@@ -4012,6 +4013,8 @@ default:
 	break;
 }
 
+var unban1 = '"' + retsuban + '"';
+
 
 if ( delay == "0"){
  delay = "" ;
@@ -4182,8 +4185,29 @@ case '"E002"': //笹塚
 		target = document.getElementById('ti24-1ad');
 		doc2= document.getElementById("ti24-1"); 
 		doc0= document.getElementById("ti24-1b");  
-		doc1= document.getElementById("ti24-1c"); 
+		doc1= document.getElementById("ti24-1c");
+
+if ( index[unban1] != undefined ){
+		if ( idx5 < index[unban1] ){
+		idx5 = 	index[unban1];
+	if ( kindna[index[unban1] ] != undefined ){
+		kind5 = kindna[index[unban1]].replaceAll('"','');
+		des5 = desna[index[unban1]].replaceAll('"','');
+		dep5 = newkinda[index[unban1]].replaceAll('"','');
+		num5 = desta[index[unban1]].replaceAll('"','');
+		ptf5 = from[index[unban1]].replaceAll('"','');
+	}
+	if ( kindna[index[unban1] +1 ] != undefined ){
+		kind6 = kindna[index[unban1] +1 ].replaceAll('"','');
+		des6 = desna[index[unban1] +1 ].replaceAll('"','');
+		dep6 = newkinda[index[unban1] +1 ].replaceAll('"','');
+		num6 = desta[index[unban1] +1 ].replaceAll('"','');
+		ptf6 = from[index[unban1] +1 ].replaceAll('"','');
+	}
+		}
+	} 
 		break;
+
 	case '"2"':
 		nameText = document.getElementById('ti24-2a');
 		target = document.getElementById('ti24-2ad');
@@ -5244,7 +5268,6 @@ if ( index[unban1] != undefined ){
 	}
 		}
 	}
-console.log( kind5 );
 
 	break;
 case '"U001"': //笹塚→京王新宿
